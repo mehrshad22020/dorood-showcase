@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face {
+    font-family: "Vazirmatn";
+    src: url("../public/fonts/vazirmatn-arabic.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { overflow: hidden; }
+  body {
+    width: 1200px; height: 630px;
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    background: linear-gradient(145deg, #12275C 0%, #1D4ED8 100%);
+    color: #fff; position: relative; overflow: hidden;
+  }
+  .orb1 { position: absolute; top: -120px; left: -80px; width: 420px; height: 420px; border-radius: 50%; background: #60a5fa; opacity: .35; filter: blur(60px); }
+  .orb2 { position: absolute; bottom: -140px; right: -60px; width: 380px; height: 380px; border-radius: 50%; background: #FBBF24; opacity: .28; filter: blur(60px); }
+  .inner { position: relative; padding: 72px 80px; }
+  .badge { display: inline-block; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 10px 22px; font-size: 24px; font-weight: 700; }
+  h1 { margin-top: 32px; font-size: 68px; font-weight: 900; line-height: 1.35; }
+  h1 .gold { color: #FBBF24; }
+  p { margin-top: 24px; font-size: 30px; line-height: 1.7; color: rgba(255,255,255,.85); }
+  .foot { position: absolute; bottom: 48px; right: 80px; left: 80px; display: flex; justify-content: space-between; align-items: center; font-size: 26px; font-weight: 800; }
+  .foot .domain { color: #FBBF24; }
+</style>
+</head>
+<body>
+  <div class="orb1"></div>
+  <div class="orb2"></div>
+  <div class="inner">
+    <span class="badge">کلاس زنده برای مدارس</span>
+    <h1>درود را <span class="gold">امتحان کن</span>،<br>نه اینکه بخوانی‌اش</h1>
+    <p>کلاس زنده، حضور خودکار، جدول شمسی — همین‌جا روی صفحه بازی کن.</p>
+  </div>
+  <div class="foot"><span>درود</span><span class="domain">doroodapp.ir</span></div>
+</body>
+</html>

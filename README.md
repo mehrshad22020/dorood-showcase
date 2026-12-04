@@ -6,6 +6,10 @@ Dorood is a Persian-first, right-to-left platform for running live online classe
 
 Engineered by one developer with a structured AI-assisted workflow (agent handoffs, acceptance reports, CI-gated merges): **475 commits**, **158 integration/spec test files**, and CI on every push — a full vitest integration suite, a 64-check REST + Socket.IO smoke suite, and a Playwright responsive matrix (10 sections × 4 viewports × 3 roles).
 
+## Redesigned landing (December 2026)
+
+A from-scratch redesign of the Dorood landing page lives in [`landing/`](landing/) — a standalone Vite + React 18 + TypeScript + Tailwind v4 app (Persian RTL, Vazirmatn, official blue + gold palette, glass design, 10 interactive blocks: playable live-room demo, role tabs, Jalali timetable, pricing calculator, live-filter FAQ). Copy is taken verbatim from the real product (5 plans, 31 FAQ answers); demo content is labelled as sample. Run it with `cd landing && npm install && npm run dev`.
+
 ## Screenshots
 
 | Live room — full session toolbar | AI assistant — live classroom game |
